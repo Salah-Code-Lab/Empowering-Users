@@ -6,7 +6,7 @@ That usual part is completely normal. However, any place filled with people will
 
 The practical real-life advice: **"Don't trust anyone you see"** completely applies here. Don't trust any random person you talk to.
 
-We've already seen what misplaced trust leads to whether it's on Roblox (*PDF files*), Instagram (*stalkers*), X (*toxicity*), or Discord (*a ton of scams*). All kinds of threat actors are constantly active.
+We've already seen what misplaced trust leads to whether it's on Roblox (*Pedos*), Instagram (*stalkers*), X (*toxicity*), or Discord (*a ton of scams*). All kinds of threat actors are constantly active.
 
 As highlighted in the **Local Executables** section:
 
@@ -24,7 +24,7 @@ Basically, **only talk to your actual friends**. Even then, do not implicitly tr
 AND MOST OF ALL—AND THIS IS OBVIOUS:
 Not to games. Not to companies. **TO ANYONE:**  
 **DO NOT SHARE ANYTHING THAT LEADS BACK TO YOU.**  
-NOT FOR AGE VERIFICATION (*BECAUSE THIS SHIT FUCKING SUCKS*). NOT FOR ANYTHING. DO NOT GIVE ANYONE A SINGLE PIECE OF YOUR PERSONAL DATA.
+NOT FOR AGE VERIFICATION (*BECAUSE THIS SUCKS*). NOT FOR ANYTHING. DO NOT GIVE ANYONE A SINGLE PIECE OF YOUR PERSONAL DATA.
 
 That is it—at least for social engineering, malware, and credential scams.
 
@@ -46,12 +46,12 @@ Your IP address isn't as sensitive as you may think. It is just a network identi
 
 **Exactly.**
 
-Do not give these low-life bums a single buck. Don't even give them two shits of a fuck. Just block them. 
+Do not give these low-life bums a single buck. Don't even give them the most valuable resource in this world, **time**. Just block them. 
 
 
 ## Cyber Threats 
 
-Disgusting unneeded ineffective 
+Disgusting, unneeded, ineffective. 
 
 If you ever see them just treat them as Text no one through the internet can Physically harm you anyway so why be reactive with them anyway ?
 
