@@ -6,7 +6,7 @@ That usual part is completely normal. However, any place filled with people will
 
 The practical real-life advice: **"Don't trust anyone you see"** completely applies here. Don't trust any random person you talk to.
 
-We've already seen what misplaced trust leads to whether it's on Roblox (*Pedos*), Instagram (*stalkers*), X (*toxicity*), or Discord (*a ton of scams*). All kinds of threat actors are constantly active.
+We've already seen what misplaced trust leads to whether it's on Roblox (*Predators*), Instagram (*stalkers*), X (*toxicity*), or Discord (*a ton of scams*). All kinds of threat actors are constantly active.
 
 As highlighted in the **Local Executables** section:
 
@@ -46,7 +46,7 @@ Your IP address isn't as sensitive as you may think. It is just a network identi
 
 **Exactly.**
 
-Do not give these low-life bums a single buck. Don't even give them the most valuable resource in this world, **time**. Just block them. 
+Do not give these scammers a single buck. Don't even give them the most valuable resource in this world, **time**. Just block them. 
 
 
 ## Cyber Threats 
