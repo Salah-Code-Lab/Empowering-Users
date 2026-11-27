@@ -1,6 +1,6 @@
 ## Analyzing Executables
 
-This manual is complex, and I know it might be hard to digest the first time through. But we are all human—we learn. That is why I am here. I learned, so I want to share my knowledge as much as I can. Not because I have to, but because I want to. I am sick of malware, sick of scammers, and sick of seeing people pay thousands of dollars for something that should be a basic right: **PROTECTION**.
+This manual is complex, and I know it might be hard to understand the first time through. But we are all human—we learn. That is why I am here. I learned, so I want to share my knowledge as much as I can. Not because I have to, but because I want to. I am sick of malware, sick of scammers, and sick of seeing people pay thousands of dollars for something that should be a basic right: **PROTECTION**.
 
 Either way, enough backstory.
 
@@ -23,18 +23,24 @@ Simply take the file and upload it to VirusTotal. If detections pop up, investig
 
 Make a note of whatever it was flagged for, then move on to **Tria.ge**.
 
-### Understanding MITRE Vectors
+### Understanding MITRE ATT&CK
 
-There are a few key concepts you should know, and I promise to keep them simple starting with **MITRE vectors**.
+There is one thing you should know, and I will keep it simple.
 
-To put it simply: **MITRE vectors are just records of what system settings a file changed, modified, or queried that caused it to be classified as a specific type of malware.**
+To put it simply: **MITRE ATT&CK vectors are just tactics that were used in world wide incidents that are organized on three concepts.** 
 
-That's it. Not so scary, right?
+* Tactics / Objectives 
+
+* Techniques
+
+* Procedures
+
+That's it.
 
 ### Using Tria.ge
 
 1. Log into Tria.ge using your email and submit your sample executable.
-2. Select at least 3 Windows versions for the sandbox run making sure one of them is the latest build (Windows 11). The rest can be older builds (e.g., Windows 10).
+2. Select at least 3 Windows versions for the sandbox run making sure one of them is the latest version (Windows 11). The rest can be older versions (e.g., Windows 10).
 
 Now, lock this rule into your core evaluation logic:
 
@@ -49,10 +55,11 @@ Even if it claims to be a legitimate utility, querying that kind of hardware tel
 ## Score
 
 after a executable had been analyzed it will have a score out of 10 
-and no ladies and gentlement that is not your math grade exam it is a score for how malicious executable is
-* sometimes it scores a 10 while it does nothing 
-* sometimes it does while doing everything 
-so common sense just basic is needed on this one
+and no ladies and gentlemen that is not your math grade exam it is a score for how malicious executable is
+* sometimes it scores a 10 while it does nothing malicious
+* sometimes it does while doing everything
+
+so common sense just basic is needed on this one.
 
 ### The Reality of Modern Software
 
@@ -60,7 +67,7 @@ Unfortunately, some legitimate commercial software and game clients query mother
 
 They do this to execute adaptive behaviors like Corrupting windows kernel to the point of it not being able to bugcheck in VirtualBox from a kernel driver, immediately exiting inside a Tria.ge sandbox, or throwing fake critical errors inside VMware.
 
-Sadly, that is where the state of software is today. Certain applications actively harvest user telemetry sometimes even from minors evem when there are privacy regulations. 
+Sadly, that is where the state of software is today. Certain applications actively harvest user telemetry sometimes even from minors even when there are privacy regulations. 
 
 
 ## The Bottom Line
